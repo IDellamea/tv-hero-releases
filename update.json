@@ -1,28 +1,28 @@
 {
- "version": "2.12.14",
- "tag": "v2.12.14",
- "published": "2026-12-09T03:30:37Z",
- "notes": "https://raw.githubusercontent.com/IDellamea/tv-hero-releases/main/NOTES-2.12.14.md",
+ "version": "2.12.15",
+ "tag": "v2.12.15",
+ "published": "2026-12-09T03:37:51Z",
+ "notes": "https://raw.githubusercontent.com/IDellamea/tv-hero-releases/main/NOTES-2.12.15.md",
  "cert_sha256": "57a4f280da1625d355981e238e80bcfff142870abcbd2ec6c11aebfbbe9d9aec",
  "apps": [
   {
    "id": "tv",
    "package": "com.ajit.tvhero",
-   "versionCode": 39,
-   "versionName": "2.12.14",
-   "file": "tv-hero-tv-2.12.14.apk",
-   "url": "https://raw.githubusercontent.com/IDellamea/tv-hero-releases/main/tv-hero-tv-2.12.14.apk",
-   "sha256": "2bd0308b7ff89c283e2bab1ee7f14e978dbac10026036741c6c73cee6171ea83",
-   "size": 751982
+   "versionCode": 40,
+   "versionName": "2.12.15",
+   "file": "tv-hero-tv-2.12.15.apk",
+   "url": "https://raw.githubusercontent.com/IDellamea/tv-hero-releases/main/tv-hero-tv-2.12.15.apk",
+   "sha256": "2dd498dddecda9fcdd3f26daaa1b7ad05771932c63f9bab2bdeb1e2f29eb8fe3",
+   "size": 751978
   },
   {
    "id": "phone",
    "package": "com.ajit.tvhero.remote",
-   "versionCode": 34,
-   "versionName": "2.12.14",
-   "file": "tv-hero-phone-2.12.14.apk",
-   "url": "https://raw.githubusercontent.com/IDellamea/tv-hero-releases/main/tv-hero-phone-2.12.14.apk",
-   "sha256": "ca28caed2a4fa44243cceb6492d3994686dcf56cabf732a5119d341d259c2920",
+   "versionCode": 35,
+   "versionName": "2.12.15",
+   "file": "tv-hero-phone-2.12.15.apk",
+   "url": "https://raw.githubusercontent.com/IDellamea/tv-hero-releases/main/tv-hero-phone-2.12.15.apk",
+   "sha256": "2f3e32a3a6b88a88c1e1c41f1349ce7ddb208988f3ff3804909397cbf74f7a21",
    "size": 4570309
   }
  ]
