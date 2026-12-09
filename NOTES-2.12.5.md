@@ -1,0 +1,3 @@
+- **tv-hero arranca solo después de reiniciar el televisor.** En televisores con su propio administrador de aplicaciones (los TCL, por ejemplo) el sistema bloquea el inicio automático de apps nuevas: la pantalla se veía pero el servicio no arrancaba, y el teléfono dejaba de encontrar el TV. Ahora la instalación y cada actualización piden ese permiso (`APP_AUTO_START`), y el televisor lo concede sin que haya que dejar la depuración activada.
+
+**Install:** phone app first (`tv-hero-phone`), then update the TV from the phone (Settings → About → Software Update). SHA-256 checksums are in `update.json`.
