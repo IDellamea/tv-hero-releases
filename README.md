@@ -3,5 +3,5 @@
 Repositorio público solo con los APK firmados y `update.json`.
 El código vive en un repositorio privado.
 
-Instalación: primero la app del celular (`tv-hero-phone-2.13.2.apk`), después
+Instalación: primero la app del celular (`tv-hero-phone-2.13.3.apk`), después
 actualizá el televisor desde el celular.
